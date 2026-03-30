@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="ApiSecurityMockApi/ApiSecurityMockApi.csproj" />
+  <Project Path="detector/detector.pyproj" Type="888888a0-9f3d-457c-b088-3a5042f75d52" Id="afc96f89-f62a-43f5-b621-46ff110873f8">
+    <Build Project="false" />
+  </Project>
+</Solution>
