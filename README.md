@@ -1,0 +1,1 @@
+Aps.Net Api that simulates real-world attack patterns and a Python-based detection engine that analyses logs for brute force attacks, scraping, and abnormal request behavior. It generates a risk score and can be extended into real-time monitoring system.
